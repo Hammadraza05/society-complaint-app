@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "society-complaint-app",
+    "slug": "society-complaint-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/GECHS ICON.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/GECHS LOGO.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1a1a1a"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/GECHS ICON.png",
+        "backgroundColor": "#1a1a1a"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.maddy5.societycomplaintapp"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "7b9192ac-1e69-4012-bd60-bb75b0dafb04"
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+# Copy from .gitignore
+node_modules/
+.expo/
+dist/
+web-build/
+.git/
+*.log
+ios/
+android/
+
+# Exclude system directories and cache
+/AppData/
+/AppData/**    # anything under AppData
+/Local Settings/
+/Application Data/
+**/Cache_Data/
